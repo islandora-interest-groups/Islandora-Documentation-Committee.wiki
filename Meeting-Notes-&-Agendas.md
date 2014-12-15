@@ -5,7 +5,7 @@
 * [September 19 - Docathon](https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/September-19,-2014---Docathon)
 * [September 23](https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/September-23,-2014)
 * [October 22](https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/October-22,-2014)
-* November 12
-* December 4
+* [November 12](https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/November-12,-2014)
+* [December 4](https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/December-5,-2014)
 
 # 2015
