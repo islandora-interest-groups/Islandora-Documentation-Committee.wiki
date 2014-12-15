@@ -38,6 +38,7 @@ other interest group notes : https://github.com/Islandora?query=interest
 * Melissa to start next call
 * Melissa to add discussion to next Roadmap agenda for having our own onDemand JIRA/Confluence (based on Robin’s experience)
 * Melissa to create the new GitHub repo and add everybody 
+
 # Next Agenda
 * Responses from the Documentation Survey
 * Confirm everybody has access to new Github space
