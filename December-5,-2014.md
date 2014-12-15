@@ -5,7 +5,7 @@ Notetaking: Melissa for Kirsta
 
 Attending: Alex, Lingling, Becky, Melissa, Jaime
 
-Regrets: Kelli, Robin, Ernie
+Regrets: Kelli, Robin, Ernie, Gabriela, Kirsta
 
 * Approve last meeting minutes - Approved
 * Responses from the Documentation Survey - to be discussed again at the next meeting
