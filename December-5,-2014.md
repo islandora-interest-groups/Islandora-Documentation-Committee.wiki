@@ -42,7 +42,7 @@ Regrets: Kelli, Robin, Ernie, Gabriela, Kirsta
 
 # Next meeting
 
-* Gabriela to put together agenda for next meeting
+* Gabriela to put together agenda for next meeting - Confirmed
 * Melissa to take notes in the next meeting - Confirmed
 * Becky to schedule next meeting and send invites- Confirmed
 * Kelli to chair next meeting - Confirmed
