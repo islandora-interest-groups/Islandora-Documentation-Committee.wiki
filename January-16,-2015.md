@@ -27,6 +27,8 @@ Regrets: Kirsta, Alex
         * Many non-DIG people have signed up to document. We need to be careful not to step on their work with any restructuring of the docs.
         * DIG members took on a few more modules. Testing often goes with documenting - some questions about what kind of testing is expected.
            * Testing is generally "figure it out for yourself and do what you can." JIRA tickets for testing are also assigned to tested from the spreadsheet.
+        * Need to create a list of goals for what we want to do with docs for next release:
+            * reorganize docs, improve images, etc
 * Request to developers - update from Melissa
 * Roadmap Committee feedback on Confluence wiki - update
 
