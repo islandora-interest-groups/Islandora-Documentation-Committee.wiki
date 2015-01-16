@@ -9,3 +9,4 @@
 * [December 4](https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/December-5,-2014)
 
 # 2015
+* [January 16](https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/January-16,-2015)
