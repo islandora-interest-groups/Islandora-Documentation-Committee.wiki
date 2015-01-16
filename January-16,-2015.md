@@ -21,7 +21,6 @@ Regrets: Kirsta, Alex
        * This is a gap in our docs right now
    * Who is the "end user" An Islandora GUI manager, content contributors, the public?
 
-* Confirm everybody has access to new Github space and that all documents were transfered
 * Release Documentation Process
     * Shared the release spreadsheet
         * Many non-DIG people have signed up to document. We need to be careful not to step on their work with any restructuring of the docs.
@@ -30,7 +29,10 @@ Regrets: Kirsta, Alex
         * Need to create a list of goals for what we want to do with docs for next release:
             * reorganize docs, improve images, etc
 * Request to developers - update from Melissa
-* Roadmap Committee feedback on Confluence wiki - update
+     * This has been done. Here's the [JIRA ticket](https://jira.duraspace.org/browse/ISLANDORA-955)
+
+* We need to determine what skills are needed to install/run/use islandora and put this out there for people.
+    * Build a basic diagram of how the pieces work
 
 * Robin suggests we look at what kind of requirements we should have for documentation from people who submit new modules to the IF. Is a readme enough?
    * We may suggest a change to the [LSAP](http://islandora.ca/developers/lsap) to require some basic & standard documentation
