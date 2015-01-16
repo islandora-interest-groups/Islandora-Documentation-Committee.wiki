@@ -38,13 +38,12 @@ Regrets: Kirsta, Alex
    * We may suggest a change to the [LSAP](http://islandora.ca/developers/lsap) to require some basic & standard documentation
 
 * **TODOS:** Melissa will make a new wiki sandbox for the DIG to play with. Jaime will start us off with his vision for how to organize, with Documentation areas: VMs, migration, general users, testing procedures
-* All: create list of action items from the survey. [Shared google document](https://docs.google.com/document/d/1rbU5YPj4-c_dYhiKAuo1pcC8feMQqxcm8i7XUeqf2hU/edit)
-
-* 
+   * All: create list of action items from the survey. [Shared google document](https://docs.google.com/document/d/1rbU5YPj4-c_dYhiKAuo1pcC8feMQqxcm8i7XUeqf2hU/edit)
 
 # Next meeting
 
+* Deal with Re-org - then do release in subsequent meetings
+
 *  Kelli to put together agenda for next meeting
-*  Ernie to take notes in the next meeting
+*  Robin to take notes in the next meeting
 *  Kirsta to chair next meeting
-*  Lingling to schedule
