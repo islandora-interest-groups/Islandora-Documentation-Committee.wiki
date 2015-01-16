@@ -44,6 +44,6 @@ Regrets: Kirsta, Alex
 
 * Deal with Re-org - then do release in subsequent meetings
 
-*  Kelli to put together agenda for next meeting
+*  Kelli to put together agenda for next meeting and notify listserv
 *  Robin to take notes in the next meeting
 *  Kirsta to chair next meeting
