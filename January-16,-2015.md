@@ -17,17 +17,30 @@ Regrets: Kirsta, Alex
        * Promote VM as an option for new users to try it out, instead of installing on a server (which may be too difficult as a starter)
        * Ernie suggests: what if main page of anything islandora (islandora.ca or documentation wiki landing page) becomes: "welcome to islandora! Download our virtual machine and start using and learning right now"
    * There may be a need for different levels of documents, for different user groups.
-      * Is "Why use Islandora" a documentation issue or a marketing issue?
-      * This is a gap in our docs right now
-      * 
+       * Is "Why use Islandora" a documentation issue or a marketing issue?
+       * This is a gap in our docs right now
+   * Who is the "end user" An Islandora GUI manager, content contributors, the public?
+
 * Confirm everybody has access to new Github space and that all documents were transfered
 * Release Documentation Process
+    * Shared the release spreadsheet
+        * Many non-DIG people have signed up to document. We need to be careful not to step on their work with any restructuring of the docs.
+        * DIG members took on a few more modules. Testing often goes with documenting - some questions about what kind of testing is expected.
+           * Testing is generally "figure it out for yourself and do what you can." JIRA tickets for testing are also assigned to tested from the spreadsheet.
 * Request to developers - update from Melissa
 * Roadmap Committee feedback on Confluence wiki - update
 
+* Robin suggests we look at what kind of requirements we should have for documentation from people who submit new modules to the IF. Is a readme enough?
+   * We may suggest a change to the [LSAP](http://islandora.ca/developers/lsap) to require some basic & standard documentation
+
+* **TODOS:** Melissa will make a new wiki sandbox for the DIG to play with. Jaime will start us off with his vision for how to organize, with Documentation areas: VMs, migration, general users, testing procedures
+* All: create list of action items from the survey. [Shared google document](https://docs.google.com/document/d/1rbU5YPj4-c_dYhiKAuo1pcC8feMQqxcm8i7XUeqf2hU/edit)
+
+* 
 
 # Next meeting
 
-*  to put together agenda for next meeting
-*  to take notes in the next meeting
-*  to chair next meeting
+*  Kelli to put together agenda for next meeting
+*  Ernie to take notes in the next meeting
+*  Kirsta to chair next meeting
+*  Lingling to schedule
