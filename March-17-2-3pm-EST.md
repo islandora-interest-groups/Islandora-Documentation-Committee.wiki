@@ -6,9 +6,9 @@ Attending:
 
 Regrets:
 
-
+* Release Documentation Process (all)
 
 
 ## Next meeting
 
-* Release Documentation Process (all)
+
