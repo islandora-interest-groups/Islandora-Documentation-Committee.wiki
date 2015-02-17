@@ -11,6 +11,7 @@ Regrets:
 * Documentation re-org (Jaime)
 * Wiki sandbox for DIG (Melissa)
 * Release Documentation Process (all)
+* Review Roster for Meeting Responsibilities (all)
 
 
 
