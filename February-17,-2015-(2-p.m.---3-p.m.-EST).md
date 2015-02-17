@@ -12,6 +12,7 @@ Regrets:
 * Wiki sandbox for DIG (Melissa)
 * Release Documentation Process (all)
 * Review Roster for Meeting Responsibilities (all)
+* Can we delete the Google Docs? (Kirsta)
 
 
 
