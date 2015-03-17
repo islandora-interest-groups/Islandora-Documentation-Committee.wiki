@@ -19,6 +19,7 @@ Regrets:
 2. Timeline and process for docs release documentation for 7.x-1.5
 3. Review Roster for Meeting Responsibilities (all)
 4. VM documentation: Review and feedback for Bryan's [outline](https://docs.google.com/document/d/1byVzp2Sd0otnH-K0gSwTvaVH7cWoA4xZVSP8UPvnnh0)
+5. What do we call the Islandora module?
 
 ## Action items from last meeting (report on progress)
 * All: review reorganized docs and send feedback to the email list
