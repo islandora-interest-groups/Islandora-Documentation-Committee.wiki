@@ -25,23 +25,25 @@ Regrets:
 (rough notes - Mar/17 DIG)
 https://docs.google.com/document/d/17xci4ExXUgtFqkPKCtnTc_8gvg13CuN66Pf9xr5asRY/edit#
 
-1. Approve last meeting minutes 
-* Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/February-17,-2015-(2-p.m.---3-p.m.-EST)
+1) Approve last meeting minutes 
+* Notes from last meeting: 
+   https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/February-17,-2015-(2-p.m.---3-p.m.-EST)
 
     motion: Melissa Anez
+
        2nd: Robin Dean 
 
-2. Timeline and process for docs release documentation for 7.x-1.5
+2) Timeline and process for docs release documentation for 7.x-1.5
 * Release date for Islandora 7.x-1.5 Apr/30
 * Release Documentation Deadline Apr/21
 
-3. Testing:
+3) Testing:
 * unclaimed sections (tuque, JWplayer, etc) possibly to be taken by some of the developers.
 
-4. Review Roster for Meeting Responsibilities (all)
+4) Review Roster for Meeting Responsibilities (all)
 https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
 
-5. VM documentation and troubleshooting: 
+5) VM documentation and troubleshooting: 
 * Review and feedback for Bryan's [outline]
 https://docs.google.com/document/d/1byVzp2Sd0otnH-K0gSwTvaVH7cWoA4xZVSP8UPvnnh0
 * Brian Brown - no need to start from zero, however not very useful as it is
