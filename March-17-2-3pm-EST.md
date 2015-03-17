@@ -68,7 +68,7 @@ https://wiki.duraspace.org/display/ISLANDORA715/Start
 
 8) What do we call the Islandora module? naming/term convention
 * old “Islandora module” to become “islandora Core module” throughout
-* “minimum viable solution stack” or “Bare Minimum” to be know as ?????, and include ?????
+* “minimum viable solution stack” or “Bare Minimum” to be know as ???, and include ???
    - Islandora Core
    - Starter Kit (pdf and basic image)
 *  “Islandora enhancements” to include other solutions packs and modules.
@@ -78,14 +78,14 @@ https://wiki.duraspace.org/display/ISLANDORA715/Start
 https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/March-17-2-3pm-EST
 * committees call group has been notified of the current doc structure, and they approve the new doc-structure
 * Action items from last meeting - Mar/17 (report on progress)
-- All: review reorganized docs and send feedback to the email list
-- All: discuss by email how to divide up the cleanup work for the reorg
-- Robin: see if I can fix the left-side tree in the wiki. If not, ask Melissa.
-- Robin: post notes from this meeting
-- Melissa: did we cover what we needed to about the wiki space?
-- Kirsta: email DIG about Google Docs
-- Kirsta: attend release meeting and present the re-organized docs to the developers
-- Kirsta: make and send out agenda for next meeting
+   - All: review reorganized docs and send feedback to the email list
+   - All: discuss by email how to divide up the cleanup work for the reorg
+   - Robin: see if I can fix the left-side tree in the wiki. If not, ask Melissa.
+   - Robin: post notes from this meeting
+   - Melissa: did we cover what we needed to about the wiki space?
+   - Kirsta: email DIG about Google Docs
+   - Kirsta: attend release meeting and present the re-organized docs to the developers
+   - Kirsta: make and send out agenda for next meeting
 
 
 
