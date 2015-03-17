@@ -1,6 +1,7 @@
 ## Attendees
 
 Chair: Melissa
+
 Notes: Jaime
 
 Attending:
