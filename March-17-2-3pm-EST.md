@@ -1,21 +1,32 @@
 ## Attendees
 
 Chair: Melissa
-
 Notes: Jaime
 
 Attending:
+* Melissa Anez
+* Kelli Babcock
+* Robin Dean
+* Lingling Jiang
+* Kirsta Stapelfeldt
+* Jaime Pinto
 
 Regrets:
-* Ernie Gillis
-* Bryan Brown
+* Alex Kent
+* Ernie Gillis (stepping out of DIG for a while)
 * Becky Yoose
+* Gabriela Mircea
+* Bryan Brown
 
 
-## Minutes
+## Minutes 
+(rough notes - Mar/17 DIG)
+https://docs.google.com/document/d/17xci4ExXUgtFqkPKCtnTc_8gvg13CuN66Pf9xr5asRY/edit#
 
 1. Approve last meeting minutes 
   * Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/February-17,-2015-(2-p.m.---3-p.m.-EST)
+    motion: Melissa Anez
+       2nd: Robin Dean 
 2. Timeline and process for docs release documentation for 7.x-1.5
 3. Review Roster for Meeting Responsibilities (all)
 4. VM documentation: Review and feedback for Bryan's [outline](https://docs.google.com/document/d/1byVzp2Sd0otnH-K0gSwTvaVH7cWoA4xZVSP8UPvnnh0)
