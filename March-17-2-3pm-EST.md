@@ -90,7 +90,8 @@ https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/March-1
 
 ## Next meeting: April 21 2:00 PM Eastern
 * Melissa will prepare next meeting's agenda
-* Need new chair, Becky for notes
+* Robin Dean: chair (check agenda items with Melissa)
+* Becky: notes
 
 
 
