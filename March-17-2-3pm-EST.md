@@ -24,13 +24,27 @@ Regrets:
 https://docs.google.com/document/d/17xci4ExXUgtFqkPKCtnTc_8gvg13CuN66Pf9xr5asRY/edit#
 
 1. Approve last meeting minutes 
-  * Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/February-17,-2015-(2-p.m.---3-p.m.-EST)
+   * Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/February-17,-2015-(2-p.m.---3-p.m.-EST)
+
     motion: Melissa Anez
        2nd: Robin Dean 
+
 2. Timeline and process for docs release documentation for 7.x-1.5
-3. Review Roster for Meeting Responsibilities (all)
-4. VM documentation: Review and feedback for Bryan's [outline](https://docs.google.com/document/d/1byVzp2Sd0otnH-K0gSwTvaVH7cWoA4xZVSP8UPvnnh0)
-5. What do we call the Islandora module?
+   * Release date for Islandora 7.x-1.5 Apr/30
+   * Release Documentation Deadline Apr/21
+   * new release spreadsheet here, with structure and links to the new space. As you can see, some new pages will have to be created: 
+https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing
+   *  all of the documentation people listed as responsible here: 
+https://docs.google.com/spreadsheets/d/1PRv2Xo-sNE_sDJHUT5OvTXmNiSHnkdJgwo7VsFkIUgY/edit?usp=sharing
+
+3. Testing:
+   * unclaimed sections (tuque, JWplayer, etc) possibly to be taken by some of the developers.
+
+4. Review Roster for Meeting Responsibilities (all)
+https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
+
+5. VM documentation: Review and feedback for Bryan's [outline](https://docs.google.com/document/d/1byVzp2Sd0otnH-K0gSwTvaVH7cWoA4xZVSP8UPvnnh0)
+8. What do we call the Islandora module?
 
 ## Action items from last meeting (report on progress)
 * All: review reorganized docs and send feedback to the email list
