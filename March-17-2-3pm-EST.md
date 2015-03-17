@@ -1,7 +1,6 @@
 ## Agenda
 Chair: Melissa
-Notetaking: Jamie
-
+Notetaking: Jaime
 Attending:
 
 Regrets:
