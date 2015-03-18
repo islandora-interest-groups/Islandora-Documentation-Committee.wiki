@@ -17,8 +17,11 @@ Notes: Jaime
 * Ernie Gillis (stepping out of DIG for a while)
 * Becky Yoose
 * Gabriela Mircea
+* Bryan Brown
+* Sean Cavanaugh (not informed of the DIG meeting today)
 
 ## 1) Approve last meeting minutes 
+* Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/February-17,-2015-(2-p.m.---3-p.m.-EST)
 * motion: Melissa Anez
 * 2nd: Robin Dean
 
@@ -32,6 +35,7 @@ Notes: Jaime
 
 ## 4) Meeting responsibilities:
 * updated: Robin will chair next meeting instead of Ernie
+* https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
 
 ## 5) VM documentation and troubleshooting
 * Reviewed Bryan's outline and left a comment about using VMs that already exist (Virtual Box) vs. making VMs (Vagrant)
