@@ -39,9 +39,11 @@ https://docs.google.com/document/d/17xci4ExXUgtFqkPKCtnTc_8gvg13CuN66Pf9xr5asRY/
 
 3) Testing:
 * unclaimed sections (tuque, JWplayer, etc) possibly to be taken by some of the developers.
+* Robin will put out a last call to the list, then it will be the DIG's responsibility
 
 4) Review Roster for Meeting Responsibilities (all)
-https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
+* updated: Robin will chair next meeting instead of Ernie
+* https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
 
 5) VM documentation and troubleshooting: 
 * Review and feedback for Bryan's [outline]
@@ -49,10 +51,10 @@ https://docs.google.com/document/d/1byVzp2Sd0otnH-K0gSwTvaVH7cWoA4xZVSP8UPvnnh0
 * Brian Brown - no need to start from zero, however not very useful as it is
 * Using Vagrant going forward (is virtualbox being discontinued?)
 * Need to make a distinction between ...
-   - Using the VM that already exists
-       and 
-   - How to make your own VM
-* Try to get VM doc ready for the release date deadline Apr/21
+   - Using VMs that already exist (Virtual Box)
+       vs.
+   - How to make your own VM (Vagrant)
+* Try to get VM doc ready for the release date (deadline Apr/21)
 
 6) Release Team documentation
 * Remark: a lot of sections on the doc not scheduled for update on the spreadsheet.
@@ -66,12 +68,12 @@ https://docs.google.com/spreadsheets/d/1PRv2Xo-sNE_sDJHUT5OvTXmNiSHnkdJgwo7VsFkI
 7) Doc page to be updated:
 https://wiki.duraspace.org/display/ISLANDORA715/Start
 
-8) What do we call the Islandora module? naming/term convention
+8) What do we call the Islandora module? Naming/terminology conventions
 * old “Islandora module” to become “islandora Core module” throughout
 * “minimum viable solution stack” or “Bare Minimum” to be know as ???, and include ???
    - Islandora Core
    - Starter Kit (pdf and basic image)
-*  “Islandora enhancements” to include other solutions packs and modules.
+*   Islandora Enhanced Installation / Extended Functionality ??? to include other solutions packs and modules.
 
 9) Quick review of the last meeting action items.
 * keep google doc dynamic documentation (such as note taking), then move the static version to github
