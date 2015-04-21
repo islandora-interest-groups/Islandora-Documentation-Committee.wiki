@@ -1,4 +1,4 @@
-Documentation Interest Group Minutes - March 17, 2015 2:00 ET
+Documentation Interest Group Minutes - April 21, 2015 2:00 ET
 # Attendees
 
 Chair: Robin Dean
