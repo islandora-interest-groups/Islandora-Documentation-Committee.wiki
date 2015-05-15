@@ -75,3 +75,4 @@ Notes: Lingling
 Agenda items:
 * Gathering feedback on documentation, including feedback system and workflow
 * Documentation style guide
+* Representative at Islandora Conference, August 3-7?
