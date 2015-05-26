@@ -35,10 +35,11 @@ Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-In
 * Discuss the process of writing/reviewing the latest version of the docs—how did it go? What worked? What can we improve next time?
   - Fewer feedback, continue collecting feedback
   - In release google spreadsheet: clearly mark on sections which need to be rewritten
-  - A new section about migration from 6 - 7 - more than release notes page
+  - A new section about migration and upgrades - more than release notes page
+  - More information about how to test the installation of modules or components
 
 * Talk about duplication of information and how to divide documentation by audience in 7.x-1.5 docs
-  - Clearly note down what can be done via Drupal interface or command line interface
+  - Separate out the things the Drupal users can do into own section, link to them from installation documents
   - Choose one solution pack with new method to see how it works
 
 * General style/formatting guidelines for documentation
