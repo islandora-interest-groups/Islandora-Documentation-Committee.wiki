@@ -34,20 +34,20 @@ Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-In
 
 * Discuss the process of writing/reviewing the latest version of the docs—how did it go? What worked? What can we improve next time?
   - Fewer feedback, continue collecting feedback
-  - Give people a framework about migration from 6 -7 - taking long time to migrate
+  - In release google spreadsheet: clearly mark on sections which need to be rewritten
+  - A new section about migration from 6 - 7 - more than release notes page
 
 * Talk about duplication of information and how to divide documentation by audience in 7.x-1.5 docs
   - Clearly note down what can be done via Drupal interface or command line interface
   - Choose one solution pack with new method to see how it works
 
 * General style/formatting guidelines for documentation
-  - Make confluence wiki page consistent, like the same footer
-  - Pick an existing one to adapt, e.g. https://www.drupal.org/style-guide/content
+  - Make confluence wiki page consistent, e.g. the same footer for every page
+  - Pick an existing one to adapt to our needs, e.g. https://www.drupal.org/style-guide/content
   - Probably the IG works on the first draft version and send out to collect feedback
 
-* Documenting test procedures in the github repos for each module, and possibly adding a section to the   - -  - -documentation wiki about releases and testing (this was raised on a committer’s call I attended)
-github repo is the better place to record test procedure for each solution pack
-need testing information to confirm 
+* Documenting test procedures in the github repos for each module, and possibly adding a section to the documentation wiki about releases and testing (this was raised on a committer’s call I attended)
+  - A github repo to collect test materials/testing cases for each solution pack that the community can contribute. Before release time, release manager and core maintainers of each solution pack are invited to go through those testing materials/testing cases, clean up duplicates or add more testing cases for new functions etc.
 
 ## 3) Next Meeting, June 19, 2015
 
@@ -56,5 +56,5 @@ https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3
 Chair: Becky
 Notes: Robin
 
-Agenda items:
-* What can we do in documentation to address issues for migration from 6 to 7?
+Agenda items for next meeting:
+* What can we do in documentation to support migration and upgrade issues?
