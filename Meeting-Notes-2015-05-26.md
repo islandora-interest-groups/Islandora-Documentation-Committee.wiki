@@ -13,6 +13,7 @@ Notes: Lingling Jiang
 * Gabriela Mircea
 * Lingling Jiang
 * Bryan Brown
+* Jaime Pinto
 
 ## Regrets:
 
@@ -24,9 +25,12 @@ Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-In
 
 ## 2) Agenda items:
 
+
+
 * Gathering feedback on documentation, including feedback system and workflow
-  - 
+  - continue collecting feedbacks
 * Documentation style guide
+  
 * Representative at Islandora Conference, August 3-7?
 
 
