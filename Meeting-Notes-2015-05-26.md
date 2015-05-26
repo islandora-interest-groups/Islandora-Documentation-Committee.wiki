@@ -33,7 +33,7 @@ Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-In
 ## 2) Agenda items:
 
 * Discuss the process of writing/reviewing the latest version of the docs—how did it go? What worked? What can we improve next time?
-  - Fewer feedback, continue collecting feedback
+  - Fewer feedback, should leave it for longer time
   - In release google spreadsheet: clearly mark on sections which require rewritten
   - A new section about migration and upgrades - more than release notes page
   - More information about how to test the installation of modules or components
