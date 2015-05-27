@@ -39,7 +39,7 @@ Notes from last meeting: https://github.com/Islandora/Islandora-Documentation-In
   - More information about how to test the installation of modules or components
 
 * Talk about duplication of information and how to divide documentation by audience in 7.x-1.5 docs
-  - Separate out the things the Drupal users can do into own section, link to them from installation documents
+  - Separate out the things the Drupal users/web interface users can do into own section, link to them from installation documents. 
   - Maybe do one or two pages with 'troubleshooting' style to have the group take a look and discuss further
 
 * General style/formatting guidelines for documentation
