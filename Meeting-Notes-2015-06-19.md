@@ -1,4 +1,4 @@
-Documentation Interest Group Minutes - June 16, 2015 2:00 ET
+Documentation Interest Group Minutes - June 19, 2015 2:00 ET
 
 # Attendees
 
