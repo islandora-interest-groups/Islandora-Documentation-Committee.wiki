@@ -61,4 +61,4 @@ Notes: Gabriela
 * Robin will make deduplication spreadsheet and send to group.
 * Michael will contact Melissa to suggest how islandora.ca can help guide people to the wiki when the wiki is more current.
 * Becky and Bryan will work together on the Contribute page.
-* (SOMEONE) will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page.
+* Lingling will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page.
