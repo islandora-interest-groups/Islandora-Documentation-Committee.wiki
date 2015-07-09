@@ -55,6 +55,7 @@ Notes: Gabriela
 * Accountability time: status of action items from last meeting (see list of "accountability items" below)
 * Style guide: need to assign this to someone to make a draft, and make a deadline so there's a draft by Sept 1
 * Documenting our processes & how we work as a group (would like to share with Hydra and other communities)
+* Look at having permanent links to documentation (rather than a version for each release) > reason behind this: some links hard coded in Islandora (see https://jira.duraspace.org/browse/ISLANDORA-1343 - discussed at 2015.07.10 Committer's Call)
 
 ### Accountability items
 * Robin will post meeting minutes.
