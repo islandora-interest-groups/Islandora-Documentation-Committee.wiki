@@ -35,3 +35,9 @@ https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3
 Chair: Robin
 
 Notes: Kelli
+
+### Agenda items for next meeting:
+* Approve minutes from last time
+
+### Accountability items
+* 
