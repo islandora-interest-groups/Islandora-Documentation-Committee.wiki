@@ -27,3 +27,11 @@ Need to assign this to someone to make a draft, and make a deadline so there's a
 
 ## 5) Look at having permanent links to documentation 
 (rather than a version for each release) > reason behind this: some links hard coded in Islandora (see https://jira.duraspace.org/browse/ISLANDORA-1343 - discussed at 2015.07.10 Committer's Call)
+
+## 6) Next Meeting, August 18, 2015, 2 PM ET
+
+https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
+
+Chair: Robin
+
+Notes: Kelli
