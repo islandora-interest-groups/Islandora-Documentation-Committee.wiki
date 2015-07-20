@@ -28,7 +28,8 @@ Need to assign this to someone to make a draft, and make a deadline so there's a
 ## 5) Look at having permanent links to documentation 
 (rather than a version for each release) > reason behind this: some links hard coded in Islandora (see https://jira.duraspace.org/browse/ISLANDORA-1343 - discussed at 2015.07.10 Committer's Call)
 
-## 6) Where do users submit documentation changes? JIRA or wiki comments (see https://groups.google.com/d/msg/islandora-docs/DlWe4eSJMJ8/yJ9nxiK15hcJ )
+## 6) Where do users submit documentation changes? 
+JIRA or wiki comments (see https://groups.google.com/d/msg/islandora-docs/DlWe4eSJMJ8/yJ9nxiK15hcJ )
 
 ## 7) Next Meeting, August 18, 2015, 2 PM ET
 
