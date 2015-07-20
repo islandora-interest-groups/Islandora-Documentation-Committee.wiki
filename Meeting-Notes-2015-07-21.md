@@ -9,13 +9,15 @@
 Notes from last meeting:
 https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-06-16
 
-## 2) Accountability time: status of action items from last meeting (see list of "accountability items" below)
+## 2) Accountability time 
 
-Robin will post meeting minutes.
-Robin will make deduplication spreadsheet and send to group.
-Michael will contact Melissa to suggest how islandora.ca can help guide people to the wiki when the wiki is more current.
-Becky and Bryan will work together on the Contribute page.
-Lingling will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page.
+Status of action items from last meeting (see list of "accountability items" below)
+
+* Robin will post meeting minutes.
+* Robin will make deduplication spreadsheet and send to group.
+* Michael will contact Melissa to suggest how islandora.ca can help guide people to the wiki when the wiki is more current.
+* Becky and Bryan will work together on the Contribute page.
+* Lingling will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page.
 
 ## 3) Style guide: need to assign this to someone to make a draft, and make a deadline so there's a draft by Sept 1
 
