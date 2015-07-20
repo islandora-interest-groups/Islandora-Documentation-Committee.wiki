@@ -18,5 +18,7 @@ Becky and Bryan will work together on the Contribute page.
 Lingling will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page.
 
 ## 3) Style guide: need to assign this to someone to make a draft, and make a deadline so there's a draft by Sept 1
+
 ## 4) Documenting our processes & how we work as a group (would like to share with Hydra and other communities)
+
 ## 5) Look at having permanent links to documentation (rather than a version for each release) > reason behind this: some links hard coded in Islandora (see https://jira.duraspace.org/browse/ISLANDORA-1343 - discussed at 2015.07.10 Committer's Call)
