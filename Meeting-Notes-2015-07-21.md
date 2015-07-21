@@ -33,7 +33,10 @@ Need to assign this to someone to make a draft, and make a deadline so there's a
 ## 6) Where do users submit documentation changes? 
 JIRA or wiki comments (see https://groups.google.com/d/msg/islandora-docs/DlWe4eSJMJ8/yJ9nxiK15hcJ )
 
-## 7) Next Meeting, August 18, 2015, 2 PM ET
+## 7) Other topics
+
+ 
+## 8) Next Meeting, August 18, 2015, 2 PM ET
 
 https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
 
