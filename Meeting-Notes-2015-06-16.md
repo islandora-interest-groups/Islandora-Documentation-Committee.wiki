@@ -26,7 +26,7 @@ https://github.com/Islandora/Islandora-Documentation-Interest-Group/wiki/Meeting
 * Robin will make a spreadsheet for members to claim a section to work on.
 
 ## 3) Islandora conference
-* Kelli, Kirsta, Bryan, and Gabriela will represent the Docs IG at the Islandora Conference in August.
+* Kelli and Bryan will represent the Docs IG at the Islandora Conference in August.
 
 ## 4) Supporting migrations & upgrades
 * Jaime is currently testing his installation instructions with Fedora 3.8.0, which requires Java 8.
