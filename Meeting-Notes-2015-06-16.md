@@ -3,7 +3,7 @@
 ## Attending:
 * Becky Yoose (Chair)
 * Robin Dean (Notes)
-* Gabriela Mircela
+* Gabriela Mircea
 * Michael Nason
 * Bryan Brown
 * Kelli Babcock
