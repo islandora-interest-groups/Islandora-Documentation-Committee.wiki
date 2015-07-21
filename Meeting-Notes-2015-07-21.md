@@ -2,7 +2,7 @@
 
 ## Attending:
 * Gabriela Mircea (Chair)
-*  (Notes)
+* Robin Dean (Notes)
 
 ## 1) Approve last meeting minutes
 
@@ -15,6 +15,8 @@ Status of action items from last meeting (see list of "accountability items" bel
 
 * Robin will post meeting minutes.
 * Robin will make deduplication spreadsheet and send to group.
+  * https://docs.google.com/spreadsheets/d/1a58tGCj1XR41I15Gic6Ey1Hwphgr5gphFKTkpofJwEI/edit?usp=sharing
+  * Should we make JIRA tickets instead?
 * Michael will contact Melissa to suggest how islandora.ca can help guide people to the wiki when the wiki is more current.
 * Becky and Bryan will work together on the Contribute page.
 * Lingling will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page.
