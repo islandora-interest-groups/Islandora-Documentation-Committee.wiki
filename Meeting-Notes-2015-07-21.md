@@ -20,6 +20,8 @@ Status of action items from last meeting (see list of "accountability items" bel
 * Michael will contact Melissa to suggest how islandora.ca can help guide people to the wiki when the wiki is more current.
 * Becky and Bryan will work together on the Contribute page.
 * Lingling will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page.
+   * https://wiki.duraspace.org/pages/viewpage.action?pageId=68063509
+
 
 ## 3) Style guide
 Need to assign this to someone to make a draft, and make a deadline so there's a draft by Sept 1
