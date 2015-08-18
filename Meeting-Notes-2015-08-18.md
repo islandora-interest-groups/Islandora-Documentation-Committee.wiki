@@ -66,22 +66,22 @@ https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3
 
 
 ## Agenda items for next meeting:
-* Approve minutes from last time
+### Approve minutes from last time
 
-* Accountability time!
-** Becky & Bryan: Finalize contribute page
-** Gabriela: Draft style guide (by Sept 15)
-** Robin: Make document to review Terms of reference
-** Robin: Update membership list in GitHub
-** Phil DevOps update
-** Melissa: archive 1.5 documentation as of the code freeze & create the new Islandora-docs space for documentation edits
-** Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing
+### Accountability time!
+1. Becky & Bryan: Finalize contribute page
+2. Gabriela: Draft style guide (by Sept 15)
+3. Robin: Make document to review Terms of reference
+4. Robin: Update membership list in GitHub
+5. Phil DevOps update
+6. Melissa: archive 1.5 documentation as of the code freeze & create the new Islandora-docs space for documentation edits
+7. Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing
 
-* Committers Calls - updates from Kelli or Bryan
-** README update (Kelli)
-** JIRA tickets
+### Committers Calls - updates from Kelli or Bryan
+1. README update (Kelli)
+2. JIRA tickets
 
-* Other topics
-** Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
+### Other topics
+* Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
 
 
