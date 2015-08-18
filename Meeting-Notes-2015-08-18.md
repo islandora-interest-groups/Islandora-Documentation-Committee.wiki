@@ -66,9 +66,9 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 
 
 ## Agenda items for next meeting:
-### Approve minutes from last time
+### 1) Approve minutes from last time
 
-### Accountability time!
+### 2) Accountability time!
 1. Becky & Bryan: Finalize contribute page
 2. Gabriela: Draft style guide (by Sept 15)
 3. Robin: Make document to review Terms of reference
@@ -77,11 +77,11 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 6. Melissa: archive 1.5 documentation as of the code freeze & create the new Islandora-docs space for documentation edits
 7. Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing
 
-### Committers Calls - updates from Kelli or Bryan
+### 3) Committers Calls - updates from Kelli or Bryan
 1. README update (Kelli)
 2. JIRA tickets
 
-### Other topics
+### 4) Other topics
 * Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
 
 
