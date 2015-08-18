@@ -33,7 +33,7 @@ Status of action items from last meeting.
   * This wiki page will be a clearinghouse for ways to contribute.
   * Documentation on code contributions and development should be maintained by the developers/committers and linked to from the documentation wiki.
   * Docs IG should have a representative in charge of attending the committers' calls. Kelli has volunteered.
-* Lingling will make a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page. - In progress
+* Lingling completed a table of what versions of Fedora were tested with what versions of Islandora for the upgrade/migration page. - In progress
    * https://wiki.duraspace.org/pages/viewpage.action?pageId=68063509
    * Group will review and comment on discussion list.
 
