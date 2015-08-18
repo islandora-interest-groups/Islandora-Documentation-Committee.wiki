@@ -24,6 +24,5 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 ## 4) Discuss feedback from Islandora Conference.
 
 ## 5) Other topics
-      - update membership list
-
+      
 ## 6) Next Meeting
