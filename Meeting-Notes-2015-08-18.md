@@ -59,10 +59,10 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
       
 ## 7) Next Meeting
 
-Tuesday, September 15 at 2 p.m. EST
-Chair: Gabriela
-Notes: Melissa
-https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
+* Tuesday, September 15 at 2 p.m. EST
+* Chair: Gabriela
+* Notes: Melissa
+* Roles: https://docs.google.com/spreadsheets/d/1TShQBPszHfjr5qUDUDT_jOhoGMcqj6isV1cyEbw3in0/edit?pli=1#gid=0
 
 
 ## Agenda items for next meeting:
