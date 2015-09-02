@@ -79,9 +79,9 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 
 ### 3) Committers Calls - updates from Kelli or Bryan
 1. README update (Kelli)
-* https://jira.duraspace.org/browse/ISLANDORA-1394
+** https://jira.duraspace.org/browse/ISLANDORA-1394
 2. JIRA tickets
-* https://jira.duraspace.org/browse/ISLANDORA-1288 
+** https://jira.duraspace.org/browse/ISLANDORA-1288 
 
 ### 4) Other topics
 * Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
