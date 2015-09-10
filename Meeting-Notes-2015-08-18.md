@@ -73,7 +73,7 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 2. Gabriela: Draft style guide (by Sept 15)
 3. Robin: Make document to review Terms of reference
 4. Robin: Update membership list in GitHub
-5. Phil DevOps Update & Develop Set of Requirements for DevOps Documentation
+5. Phil: DevOps Update & Develop Set of Requirements for DevOps Documentation
 6. Melissa: archive 1.5 documentation as of the code freeze & create the new Islandora-docs space for documentation edits
 7. Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing
 
