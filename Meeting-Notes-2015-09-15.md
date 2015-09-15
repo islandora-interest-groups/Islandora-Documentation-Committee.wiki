@@ -1,4 +1,4 @@
-# Documentation Interest Group Minutes - September 18=5, 2015 2:00 ET
+# Documentation Interest Group Minutes - September 15, 2015 2:00 ET
 
 ## Attending:
 
