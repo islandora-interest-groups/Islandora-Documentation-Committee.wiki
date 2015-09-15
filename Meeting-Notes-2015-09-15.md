@@ -1,0 +1,25 @@
+# Documentation Interest Group Minutes - September 18=5, 2015 2:00 ET
+
+## Attending:
+
+### 1) Approve minutes from last time
+https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-08-18
+
+### 2) Accountability time!
+1. Becky & Bryan: Finalize contribute page
+2. Gabriela: Draft style guide (by Sept 15)
+3. Robin: Make document to review Terms of reference
+4. Robin: Update membership list in GitHub
+5. Phil: DevOps Update & Develop Set of Requirements for DevOps Documentation
+6. Melissa: archive 1.5 documentation as of the code freeze & create the new Islandora-docs space for documentation edits
+7. Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing
+
+### 3) Committers Calls - updates from Kelli or Bryan
+1. README update (Kelli)
+1.1 https://jira.duraspace.org/browse/ISLANDORA-1394
+2. JIRA tickets
+2.1 https://jira.duraspace.org/browse/ISLANDORA-1288 
+2.2 https://jira.duraspace.org/browse/ISLANDORA-1426
+
+### 4) Other topics
+* Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
