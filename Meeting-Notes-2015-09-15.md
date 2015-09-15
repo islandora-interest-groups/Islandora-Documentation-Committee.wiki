@@ -1,6 +1,8 @@
 # Documentation Interest Group Minutes - September 15, 2015 2:00 ET
 
 ## Attending:
+* Chair: Gabriela
+* Notes: Melissa
 
 ### 1) Approve minutes from last time
 https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-08-18
