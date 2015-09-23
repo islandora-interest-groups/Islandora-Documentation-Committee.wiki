@@ -1,7 +1,7 @@
-# Documentation Interest Group Minutes - September 15, 2015 2:00 ET
+# Documentation Interest Group Minutes - October 20, 2015 2:00 ET
 
 ## Attending:
-* Chair: Gabriela
+* Chair: Kelli
 * Notes: Melissa
 
 ### 1) Approve minutes from last time
