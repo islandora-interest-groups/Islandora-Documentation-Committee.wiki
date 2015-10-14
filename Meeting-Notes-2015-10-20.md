@@ -1,8 +1,8 @@
 # Documentation Interest Group Minutes - October 20, 2015 2:00 ET
 
 ## Attending:
-* Chair: Kelli
-* Notes: Melissa
+* Chair: Kelli [need new chair]
+* Notes: Melissa [need new notetaker]
 
 ### 1) Approve minutes from last time
 https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-08-18
@@ -27,3 +27,5 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 
 ### 4) Other topics
 * Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
+
+* QADan wrote some documentation for [Drupal rules](https://gist.github.com/qadan/2d5b71890b58c6528104) and Islandora and would like the DIG to review
