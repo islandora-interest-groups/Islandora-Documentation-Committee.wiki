@@ -1,4 +1,4 @@
-# Documentation Interest Group Minutes - October 20, 2015 2:00 ET
+# Documentation Interest Group Minutes - October 27, 2015 2:00 ET
 
 ## Attending:
 * Chair: Kelli [need new chair]
