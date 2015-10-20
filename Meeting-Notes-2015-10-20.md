@@ -1,8 +1,8 @@
 # Documentation Interest Group Minutes - October 27, 2015 2:00 ET
 
 ## Attending:
-* Chair: Kelli [need new chair]
-* Notes: Melissa [need new notetaker]
+* Chair: Kelli
+* Notes: Melissa
 
 ### 1) Approve minutes from last time
 https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-08-18
