@@ -20,7 +20,7 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 - [x] 1. README update (Kelli)
   - [x] ~~1.1 https://jira.duraspace.org/browse/ISLANDORA-1394~~ **(resolved)**
 - [ ] 2. JIRA tickets
-  - [ ] 2.1 https://jira.duraspace.org/browse/ISLANDORA-1426
+  - [x] ~~2.1 https://jira.duraspace.org/browse/ISLANDORA-1426~~ **(resolved)**
   - [ ] 2.2 https://jira.duraspace.org/browse/ISLANDORA-1489
   - [ ] 2.3 https://jira.duraspace.org/browse/ISLANDORA-1495
   - [x] ~~2.4 https://jira.duraspace.org/browse/ISLANDORA-1503~~ **(resolved)**
