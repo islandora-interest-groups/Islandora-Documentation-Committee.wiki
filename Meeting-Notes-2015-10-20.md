@@ -27,7 +27,10 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 
 ### 4) Other topics
 * Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
+   * Kelli to send out a call for convenors to the listserv next week & contact Robin to see if she is still interested.
 
 * QADan wrote some documentation for [Drupal rules](https://gist.github.com/qadan/2d5b71890b58c6528104) and Islandora and would like the DIG to review
+   * Lingling will review. The DIG agreed that QADan is THE BEST.
 
 * Recruitment
+   * Kelli to send out notice along with call for convenors
