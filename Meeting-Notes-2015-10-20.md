@@ -17,10 +17,10 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 7. Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing - do not have the manpower to complete this level of review for this release. Using the [Release Spreadsheet](https://docs.google.com/spreadsheets/d/1PRv2Xo-sNE_sDJHUT5OvTXmNiSHnkdJgwo7VsFkIUgY/edit#gid=1041823630) to track work instead.
 
 ### 3) Committers Calls - updates from Kelli or Bryan
-- [ ] 1. README update (Kelli)
-  - [ ] 1.1 https://jira.duraspace.org/browse/ISLANDORA-1394
+- [x] 1. README update (Kelli)
+  - [x] ~~1.1 https://jira.duraspace.org/browse/ISLANDORA-1394~~ **(resolved)**
 - [ ] 2. JIRA tickets
-  - [ ] 2.1 https://jira.duraspace.org/browse/ISLANDORA-1288 
+  - [ ] 2.1 https://jira.duraspace.org/browse/ISLANDORA-1506
   - [ ] 2.2 https://jira.duraspace.org/browse/ISLANDORA-1426
   - [ ] 2.3 https://jira.duraspace.org/browse/ISLANDORA-1489
   - [ ] 2.4 https://jira.duraspace.org/browse/ISLANDORA-1495
