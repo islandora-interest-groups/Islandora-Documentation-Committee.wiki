@@ -30,3 +30,5 @@ https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Gr
 * Kelli stepping down as Convenor and Kirsta on maternity leave. Call for Convenors?
 
 * QADan wrote some documentation for [Drupal rules](https://gist.github.com/qadan/2d5b71890b58c6528104) and Islandora and would like the DIG to review
+
+* Recruitment
