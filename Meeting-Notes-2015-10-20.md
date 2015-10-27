@@ -8,13 +8,13 @@
 https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-08-18
 
 ### 2) Accountability time!
-1. Becky & Bryan: Finalize contribute page
-2. Gabriela: Draft style guide (by Sept 15)
-3. Robin: Make document to review Terms of reference
-4. Robin: Update membership list in GitHub
-5. Phil: DevOps Update & Develop Set of Requirements for DevOps Documentation
+1. Becky & Bryan: Finalize contribute page - Kelli to take this on, review notes, and update to match with [contributing.md](https://github.com/Islandora/islandora/blob/7.x/CONTRIBUTING.md)
+2. Gabriela: Draft style guide (by Sept 15) - still in progress
+3. Robin: Make document to review Terms of reference - not present. leave for next meeting
+4. Robin: Update membership list in GitHub - not present. leave for next meeting
+5. Phil: DevOps Update & Develop Set of Requirements for DevOps Documentation - not present. leave for next meeting
 6. Melissa: archive 1.5 documentation as of the code freeze & create the new Islandora-docs space for documentation edits
-7. Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing
+7. Kelli: Update 1.6 documentation tracking spreadsheet - https://docs.google.com/spreadsheets/d/15ooWqaWhboOiwjsbnlv4D6Z5qWJKxmGdSLAhPPKY0MQ/edit?usp=sharing - do not have the manpower to complete this level of review for this release. Using the [Release Spreadsheet](https://docs.google.com/spreadsheets/d/1PRv2Xo-sNE_sDJHUT5OvTXmNiSHnkdJgwo7VsFkIUgY/edit#gid=1041823630) to track work instead.
 
 ### 3) Committers Calls - updates from Kelli or Bryan
 - [ ] 1. README update (Kelli)
