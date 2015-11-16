@@ -5,7 +5,8 @@
 * Chair: 
 * Notes:
 
-### 1) Approve minutes from last time: https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-10-20
+### 1) Approve minutes from last time: 
+* https://github.com/islandora-interest-groups/Islandora-Documentation-Interest-Group/wiki/Meeting-Notes-2015-10-20
 
 
 ### 2) Accountability time!
