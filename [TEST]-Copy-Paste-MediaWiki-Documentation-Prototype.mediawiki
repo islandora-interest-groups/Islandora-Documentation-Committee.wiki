@@ -1,0 +1,41 @@
+== Standard Islandora ==
+
+=== Node thumbnails using EVAs ===
+
+'''Node display''' ✅: There is an EVA view (Islandora Core Feature) that renders as an image the node's attached media tagged Thumbnail. Since it is an EVA, it shows up on the Manage Display page that you can place like a "field" and can be used in one or more display modes. Thus you can include a thumbnail as part of a rendered node entity (e.g. Teaser).
+
+'''Views''': 🪵 If you are looking for the EVA view in the list of "Fields" available to Views for a node, you will not find it. You can, however, set the View to display Rendered Entities, and select a view mode that uses EVA thumbnails (as configured above). Alternately, you can enable (and possible set up) the contrib [https://www.drupal.org/project/views_field_view Views Field View] module (in Beta) to show a view as a field in another view.
+
+'''Solr''' ❌: When indexing into Solr, it is not possible to select the EVA view as a field either. If you needed the URL indexed to be fulltext searchable (why?) then you could set "Rendered Entity" as one of your indexing methods, and your rendered entity includes the EVA-based thumbnail, you will be able to index content including the thumbnail's image as part of the indexed HTML. However it is not possible to retrieve just that URL from Solr.
+
+=== Node thumbnails using Tokens ===
+
+There is a token, [https://github.com/Islandora/islandora/pull/855 currently broken], [islandoratokens:media-thumbnail-image:url] that calculates the URL of the thumbnail (directly to the image as i understand it).
+
+It mus be used in a place where tokens evaluated with a node in context. 
+
+'''Node Display''' 🪵 Out of the box, no. See Field Token Value, below (untested).
+
+'''Views''': 🪵 Out of the box, no. See Field Token Value, below.
+
+'''Solr''': 🪵 Out of the box, no. See Search API Field Token, below.
+
+==== Contrib modules using Tokens ====
+
+* Metatag and Schema Metatag
+** sets RDF (metatag) or JSON-LD (schema metatag) metadata in your HTML <head> 
+* [https://www.drupal.org/project/field_token_value Field Token Value] 
+** Apparently lets you set fields containing tokens (or text plus tokens) in Views and on the Manage Display page
+* [https://www.drupal.org/project/search_api_field_token Search API Field Token] (untested, in alpha)
+** Apparently lets you index things as "fields" in search api that contain tokens.
+
+=== Multi-file Media ===
+
+How do you set a thumbnail for the node in a multi-file media? Either:
+* Put an entity reference field on the node, pointing to the appropriate Media.
+* Use Integer Weight Selectors ([https://github.com/Islandora/islandora/pull/894 PR]) and use the first
+
+
+More relevant with MFM: 
+* how to you access that 'thumbnail' property of media? It gets populated automatically by the Image media storage handler, but not for other media types. they do have this property, but it just defaults to a different static PNG icon.
+* it is possible to run MFM derivatives where you generate the thumbnail (e.g. from a PDF or a film) and store it to an image field on the same media. NOTE: Don't call it field_thumbnail, that gets very confusing with the built in thing! Use field_thumbnail_derivative or something. Then in Views, you can use this field as the primary, and the built-in thumbnail as a backup.
